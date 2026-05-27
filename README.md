@@ -21,16 +21,21 @@
 
 ## 📚 Table of Contents
 
-- [Overview](#-overview)
-- [Features](#-features)
-- [Screenshots](#-screenshots)
-- [Tech Stack](#-tech-stack)
-- [Database](#-database)
-- [Getting Started](#-getting-started)
-- [Project Structure](#-project-structure)
-- [Future Improvements](#-future-improvements)
+- [Overview](#overview)
+- [Features](#features)
+- [Screenshots](#screenshots)
+- [Tech Stack](#tech-stack)
+- [Database](#database)
+- [Database Schema](#database-schema)
+- [Requirements](#requirements)
+- [Getting Started](#getting-started)
+- [Project Structure](#project-structure)
+- [What I Learned](#what-i-learned)
+- [Future Improvements](#future-improvements)
+
 ---
 
+<a id="overview"></a>
 ## 📌 Overview
 
 **MediaRent** is a desktop application for managing a simple media rental process.
@@ -40,7 +45,7 @@ It allows users to manage customers, books, games, active rentals, returns and d
 The project was created to practice building a database-driven desktop application with **C++**, **Qt Widgets**, **CMake** and **Microsoft SQL Server**. The main focus was on CRUD operations, relational data handling, input validation and a modern dark UI.
 
 ---
-
+<a id="features"></a>
 ## ✨ Features
 
 ### 👤 User Management
@@ -65,7 +70,10 @@ The project was created to practice building a database-driven desktop applicati
 - refresh database data
 - export rental data to CSV
 - show action feedback in the status bar
+  
 ---
+
+<a id="screenshots"></a>
 
 ## 📸 Screenshots
 
@@ -83,6 +91,7 @@ The project was created to practice building a database-driven desktop applicati
 
 ---
 
+<a id="tech-stack"></a>
 ## 🛠️ Tech Stack
 
 | Area | Technology |
@@ -98,6 +107,8 @@ The project was created to practice building a database-driven desktop applicati
 | Platform | Desktop / Windows |
 
 ---
+
+<a id="database"></a>
 
 ## 🗄️ Database
 
@@ -122,6 +133,8 @@ Connection Timeout=5;
 The connection string may need to be adjusted depending on the local SQL Server instance.  
 
 ---
+
+<a id="database-schema"></a>
 
 ## 🧱 Database Schema
 
@@ -195,6 +208,8 @@ VALUES
 
 ---
 
+<a id="requirements"></a>
+
 ## ⚙️ Requirements
 
 To build and run the project locally, you need:
@@ -207,6 +222,8 @@ To build and run the project locally, you need:
 - Qt SQL module
 
 ---
+
+<a id="getting-started"></a>
 
 ## 🚀 Getting Started
 1. Clone the repository  
@@ -250,6 +267,8 @@ After building, run the generated MediaRent executable.
 
 ---
 
+<a id="project-structure"></a>
+
 ## 📁 Project Structure
 ```
 MediaRent/
@@ -276,6 +295,8 @@ MediaRent/
 
 ---
 
+<a id="what-i-learned"></a>
+
 ## 🧠 What I Learned
 
 This project helped me practice:
@@ -291,6 +312,8 @@ This project helped me practice:
 - organizing a CMake-based Qt project
 
 ---
+
+<a id="future-improvements"></a>
 
 ## 🚧 Future Improvements
 
