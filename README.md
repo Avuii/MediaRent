@@ -33,11 +33,12 @@
 
 ## 📌 Overview
 
-**MediaRent** is a desktop application for managing a simple media rental process.  
+**MediaRent** is a desktop application for managing a simple media rental process.
+
 It allows users to manage customers, books, games, active rentals, returns and due dates in one clean desktop interface.
 
-The project was created to practice building a database-driven desktop application with **C++**, **Qt Widgets**, **CMake** and **Microsoft SQL Server**.  
-The main focus was on CRUD operations, relational data handling, input validation and a modern dark UI.
+The project was created to practice building a database-driven desktop application with **C++**, **Qt Widgets**, **CMake** and **Microsoft SQL Server**. The main focus was on CRUD operations, relational data handling, input validation and a modern dark UI.
+
 ---
 
 ## ✨ Features
