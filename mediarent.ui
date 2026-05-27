@@ -1,0 +1,947 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MediaRent</class>
+ <widget class="QMainWindow" name="MediaRent">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>950</width>
+    <height>1657</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MediaRent</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QWidget#centralwidget {
+    background-color: #0F1117;
+    color: #E6EAF2;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 10pt;
+}</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QLabel" name="MediaRentLabel">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>30</y>
+      <width>191</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Segoe UI</family>
+      <pointsize>20</pointsize>
+      <fontweight>DemiBold</fontweight>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLabel#MediaRentLabel {
+    background-color: transparent;
+    color: #F3F4F6;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 20pt;
+    font-weight: 600;
+}</string>
+    </property>
+    <property name="text">
+     <string>MediaRent</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="Odswiez">
+    <property name="geometry">
+     <rect>
+      <x>720</x>
+      <y>30</y>
+      <width>90</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton#Odswiez {
+    background-color: #222734;
+    color: #E5E7EB;
+    border: 1px solid #343B4A;
+    border-radius: 10px;
+    padding: 7px 14px;
+    font-weight: 500;
+}
+
+QPushButton#Odswiez:hover {
+    background-color: #2A3040;
+    border: 1px solid #4B5563;
+}
+
+QPushButton#Odswiez:pressed {
+    background-color: #111827;
+    border: 1px solid #10A37F;
+}</string>
+    </property>
+    <property name="text">
+     <string>Odśwież</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="Eksportuj">
+    <property name="geometry">
+     <rect>
+      <x>820</x>
+      <y>30</y>
+      <width>90</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton#Eksportuj {
+    background-color: #222734;
+    color: #E5E7EB;
+    border: 1px solid #343B4A;
+    border-radius: 10px;
+    padding: 7px 14px;
+    font-weight: 500;
+}
+
+QPushButton#Eksportuj:hover {
+    background-color: #2A3040;
+    border: 1px solid #4B5563;
+}
+
+QPushButton#Eksportuj:pressed {
+    background-color: #111827;
+    border: 1px solid #10A37F;
+}</string>
+    </property>
+    <property name="text">
+     <string>Eksportuj</string>
+    </property>
+   </widget>
+   <widget class="QScrollArea" name="scrollArea">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>50</y>
+      <width>911</width>
+      <height>1551</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QScrollArea#scrollArea {
+    background-color: transparent;
+    border: none;
+}</string>
+    </property>
+    <property name="widgetResizable">
+     <bool>true</bool>
+    </property>
+    <widget class="QWidget" name="scrollAreaWidgetContents">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>0</y>
+       <width>911</width>
+       <height>1551</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QWidget#scrollAreaWidgetContents {
+    background-color: transparent;
+}</string>
+     </property>
+     <widget class="QGroupBox" name="AktualneWypozyczenia">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>430</y>
+        <width>871</width>
+        <height>311</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QGroupBox#AktualneWypozyczenia {
+    background-color: #171A21;
+    color: #E5E7EB;
+    border: 1px solid #2A2F3A;
+    border-radius: 14px;
+    margin-top: 14px;
+    padding: 12px;
+    font-weight: 600;
+}
+
+QGroupBox#AktualneWypozyczenia::title {
+    subcontrol-origin: margin;
+    left: 14px;
+    padding: 0px 8px;
+    color: #F3F4F6;
+    background-color: #171A21;
+}</string>
+      </property>
+      <property name="title">
+       <string>Aktualne wypożyczenia</string>
+      </property>
+      <widget class="QTableWidget" name="tabelaaktualnewypoczyczenia">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>40</y>
+         <width>851</width>
+         <height>261</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">QTableWidget {
+    background-color: #10131A;
+    alternate-background-color: #151922;
+    color: #E5E7EB;
+    border: 1px solid #303644;
+    border-radius: 10px;
+    gridline-color: #252B36;
+    selection-background-color: #1F4F46;
+    selection-color: white;
+}
+
+QTableWidget::item {
+    padding: 7px;
+    border: none;
+}
+
+QTableWidget::item:selected {
+    background-color: #1F4F46;
+    color: white;
+}
+
+QTableCornerButton::section {
+    background-color: #202532;
+    border: none;
+    border-right: 1px solid #303644;
+    border-bottom: 1px solid #303644;
+}
+
+QHeaderView::section {
+    background-color: #202532;
+    color: #F3F4F6;
+    padding: 7px;
+    border: none;
+    border-right: 1px solid #303644;
+    border-bottom: 1px solid #303644;
+    font-weight: 700;
+}</string>
+       </property>
+       <column>
+        <property name="text">
+         <string>Użytkownik</string>
+        </property>
+       </column>
+       <column>
+        <property name="text">
+         <string>Pozycja</string>
+        </property>
+       </column>
+       <column>
+        <property name="text">
+         <string>Data wypożyczenia</string>
+        </property>
+       </column>
+       <column>
+        <property name="text">
+         <string>Termin zwrotu</string>
+        </property>
+       </column>
+       <column>
+        <property name="text">
+         <string>Status</string>
+        </property>
+       </column>
+       <column>
+        <property name="text">
+         <string>Akcje</string>
+        </property>
+       </column>
+      </widget>
+     </widget>
+     <widget class="QGroupBox" name="Wypozyczanie">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>40</y>
+        <width>871</width>
+        <height>361</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QGroupBox#Wypozyczanie {
+    background-color: #171A21;
+    color: #E5E7EB;
+    border: 1px solid #2A2F3A;
+    border-radius: 14px;
+    margin-top: 14px;
+    padding: 12px;
+    font-weight: 600;
+}
+
+QGroupBox#Wypozyczanie ::title {
+    subcontrol-origin: margin;
+    left: 14px;
+    padding: 0px 8px;
+    color: #F3F4F6;
+    background-color: #171A21;
+}</string>
+      </property>
+      <property name="title">
+       <string>Nowe wypożyczenie</string>
+      </property>
+      <widget class="QPushButton" name="Wypozycz">
+       <property name="geometry">
+        <rect>
+         <x>279</x>
+         <y>300</y>
+         <width>131</width>
+         <height>41</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">QPushButton#Wypozycz {
+    background-color: #10A37F;
+    color: white;
+    border: 1px solid #10A37F;
+    border-radius: 10px;
+    padding: 7px 14px;
+    font-weight: 700;
+}
+
+QPushButton#Wypozycz:hover {
+    background-color: #13B88F;
+    border: 1px solid #13B88F;
+}
+
+QPushButton#Wypozycz:pressed {
+    background-color: #0E8F70;
+    border: 1px solid #0E8F70;
+}
+
+QPushButton#Wypozycz:disabled {
+    background-color: #214A43;
+    color: #9CA3AF;
+    border: 1px solid #214A43;
+}</string>
+       </property>
+       <property name="text">
+        <string>Wypożycz</string>
+       </property>
+      </widget>
+      <widget class="QPushButton" name="WyczyscWybor">
+       <property name="geometry">
+        <rect>
+         <x>420</x>
+         <y>300</y>
+         <width>151</width>
+         <height>41</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">QPushButton#WyczyscWybor {
+    background-color: #272B36;
+    color: #D1D5DB;
+    border: 1px solid #3B4252;
+    border-radius: 10px;
+    padding: 7px 14px;
+    font-weight: 500;
+}
+
+QPushButton#WyczyscWybor:hover {
+    background-color: #303644;
+}
+
+QPushButton#WyczyscWybor:pressed {
+    background-color: #111827;
+    border: 1px solid #10A37F;
+}</string>
+       </property>
+       <property name="text">
+        <string>Wyczyść wybór</string>
+       </property>
+      </widget>
+      <widget class="QGroupBox" name="Uzytkownik">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>40</y>
+         <width>401</width>
+         <height>251</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">QGroupBox#Uzytkownik{
+    background-color: #1B1F27;
+    color: #E5E7EB;
+    border: 1px solid #303644;
+    border-radius: 12px;
+    margin-top: 12px;
+    padding: 10px;
+    font-weight: 600;
+}
+
+QGroupBox#Uzytkownik::title {
+    subcontrol-origin: margin;
+    left: 12px;
+    padding: 0px 8px;
+    color: #F3F4F6;
+    background-color: #1B1F27;
+}</string>
+       </property>
+       <property name="title">
+        <string>Użytkownik</string>
+       </property>
+       <widget class="QTableWidget" name="tabelaUzytkownik">
+        <property name="geometry">
+         <rect>
+          <x>10</x>
+          <y>30</y>
+          <width>381</width>
+          <height>211</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QTableWidget {
+    background-color: #10131A;
+    alternate-background-color: #151922;
+    color: #E5E7EB;
+    border: 1px solid #303644;
+    border-radius: 10px;
+    gridline-color: #252B36;
+    selection-background-color: #1F4F46;
+    selection-color: white;
+}
+
+QTableWidget::item {
+    padding: 7px;
+    border: none;
+}
+
+QTableWidget::item:selected {
+    background-color: #1F4F46;
+    color: white;
+}
+
+QTableCornerButton::section {
+    background-color: #202532;
+    border: none;
+    border-right: 1px solid #303644;
+    border-bottom: 1px solid #303644;
+}
+
+QHeaderView::section {
+    background-color: #202532;
+    color: #F3F4F6;
+    padding: 7px;
+    border: none;
+    border-right: 1px solid #303644;
+    border-bottom: 1px solid #303644;
+    font-weight: 700;
+}</string>
+        </property>
+        <column>
+         <property name="text">
+          <string>Imie</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>Nazwisko</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>E-mail</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>Wypożyczenia</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>Akcje</string>
+         </property>
+        </column>
+       </widget>
+      </widget>
+      <widget class="QGroupBox" name="Pozycja">
+       <property name="geometry">
+        <rect>
+         <x>420</x>
+         <y>40</y>
+         <width>441</width>
+         <height>251</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">QGroupBox#Pozycja {
+    background-color: #1B1F27;
+    color: #E5E7EB;
+    border: 1px solid #303644;
+    border-radius: 12px;
+    margin-top: 12px;
+    padding: 10px;
+    font-weight: 600;
+}
+
+QGroupBox#Pozycja::title {
+    subcontrol-origin: margin;
+    left: 12px;
+    padding: 0px 8px;
+    color: #F3F4F6;
+    background-color: #1B1F27;
+}</string>
+       </property>
+       <property name="title">
+        <string>Pozycja</string>
+       </property>
+       <widget class="QTableWidget" name="tabelaPozycja">
+        <property name="geometry">
+         <rect>
+          <x>10</x>
+          <y>30</y>
+          <width>421</width>
+          <height>211</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QTableWidget {
+    background-color: #10131A;
+    alternate-background-color: #151922;
+    color: #E5E7EB;
+    border: 1px solid #303644;
+    border-radius: 10px;
+    gridline-color: #252B36;
+    selection-background-color: #1F4F46;
+    selection-color: white;
+}
+
+QTableWidget::item {
+    padding: 7px;
+    border: none;
+}
+
+QTableWidget::item:selected {
+    background-color: #1F4F46;
+    color: white;
+}
+
+QTableCornerButton::section {
+    background-color: #202532;
+    border: none;
+    border-right: 1px solid #303644;
+    border-bottom: 1px solid #303644;
+}
+
+QHeaderView::section {
+    background-color: #202532;
+    color: #F3F4F6;
+    padding: 7px;
+    border: none;
+    border-right: 1px solid #303644;
+    border-bottom: 1px solid #303644;
+    font-weight: 700;
+}</string>
+        </property>
+        <column>
+         <property name="text">
+          <string>Typ</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>Tytuł</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>Autor/Studio</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>Wszystkie</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>Dostępne</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>Wypożyczone</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>Akcje</string>
+         </property>
+        </column>
+       </widget>
+      </widget>
+     </widget>
+     <widget class="QGroupBox" name="Panelzarzadzania">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>760</y>
+        <width>871</width>
+        <height>761</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QGroupBox#Panelzarzadzania {
+    background-color: #171A21;
+    color: #E5E7EB;
+    border: 1px solid #2A2F3A;
+    border-radius: 14px;
+    margin-top: 14px;
+    padding: 12px;
+    font-weight: 600;
+}
+
+QGroupBox#Panelzarzadzania::title {
+    subcontrol-origin: margin;
+    left: 14px;
+    padding: 0px 8px;
+    color: #F3F4F6;
+    background-color: #171A21;
+}</string>
+      </property>
+      <property name="title">
+       <string>Panel zarządzania</string>
+      </property>
+      <widget class="QGroupBox" name="Uzytkownicy">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>50</y>
+         <width>841</width>
+         <height>311</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">QGroupBox#Uzytkownicy {
+    background-color: #1B1F27;
+    color: #E5E7EB;
+    border: 1px solid #303644;
+    border-radius: 12px;
+    margin-top: 12px;
+    padding: 10px;
+    font-weight: 600;
+}
+
+QGroupBox#Uzytkownicy::title {
+    subcontrol-origin: margin;
+    left: 12px;
+    padding: 0px 8px;
+    color: #F3F4F6;
+    background-color: #1B1F27;
+}</string>
+       </property>
+       <property name="title">
+        <string>Użytkownicy</string>
+       </property>
+       <widget class="QPushButton" name="DodajUzytkownika">
+        <property name="geometry">
+         <rect>
+          <x>310</x>
+          <y>250</y>
+          <width>201</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QPushButton#DodajUzytkownika {
+    background-color: #17352F;
+    color: #A7F3D0;
+    border: 1px solid #10A37F;
+    border-radius: 10px;
+    padding: 7px 14px;
+    font-weight: 700;
+}
+
+QPushButton#DodajUzytkownika:hover {
+    background-color: #1D4A40;
+    color: white;
+}
+
+QPushButton#DodajUzytkownika:pressed {
+    background-color: #0E8F70;
+    color: white;
+}</string>
+        </property>
+        <property name="text">
+         <string>+ Dodaj użytkownika</string>
+        </property>
+       </widget>
+       <widget class="QTableWidget" name="tabelaUzytkownik_2">
+        <property name="geometry">
+         <rect>
+          <x>10</x>
+          <y>30</y>
+          <width>821</width>
+          <height>211</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QTableWidget {
+    background-color: #10131A;
+    alternate-background-color: #151922;
+    color: #E5E7EB;
+    border: 1px solid #303644;
+    border-radius: 10px;
+    gridline-color: #252B36;
+    selection-background-color: #1F4F46;
+    selection-color: white;
+}
+
+QTableWidget::item {
+    padding: 7px;
+    border: none;
+}
+
+QTableWidget::item:selected {
+    background-color: #1F4F46;
+    color: white;
+}
+
+QTableCornerButton::section {
+    background-color: #202532;
+    border: none;
+    border-right: 1px solid #303644;
+    border-bottom: 1px solid #303644;
+}
+
+QHeaderView::section {
+    background-color: #202532;
+    color: #F3F4F6;
+    padding: 7px;
+    border: none;
+    border-right: 1px solid #303644;
+    border-bottom: 1px solid #303644;
+    font-weight: 700;
+}</string>
+        </property>
+        <column>
+         <property name="text">
+          <string>Imie</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>Nazwisko</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>E-mail</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>Akcje</string>
+         </property>
+        </column>
+       </widget>
+      </widget>
+      <widget class="QGroupBox" name="Pozycje">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>400</y>
+         <width>841</width>
+         <height>321</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">QGroupBox#Pozycje {
+    background-color: #1B1F27;
+    color: #E5E7EB;
+    border: 1px solid #303644;
+    border-radius: 12px;
+    margin-top: 12px;
+    padding: 10px;
+    font-weight: 600;
+}
+
+QGroupBox#Pozycje::title {
+    subcontrol-origin: margin;
+    left: 12px;
+    padding: 0px 8px;
+    color: #F3F4F6;
+    background-color: #1B1F27;
+}</string>
+       </property>
+       <property name="title">
+        <string>Pozycje</string>
+       </property>
+       <widget class="QPushButton" name="DodajPozycje">
+        <property name="geometry">
+         <rect>
+          <x>310</x>
+          <y>260</y>
+          <width>211</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QPushButton#DodajPozycje {
+    background-color: #17352F;
+    color: #A7F3D0;
+    border: 1px solid #10A37F;
+    border-radius: 10px;
+    padding: 7px 14px;
+    font-weight: 700;
+}
+
+QPushButton#DodajPozycje:hover {
+    background-color: #1D4A40;
+    color: white;
+}
+
+QPushButton#DodajPozycje:pressed {
+    background-color: #0E8F70;
+    color: white;
+}</string>
+        </property>
+        <property name="text">
+         <string>+ Dodaj pozycję</string>
+        </property>
+       </widget>
+       <widget class="QTableWidget" name="tabelaPozycja_2">
+        <property name="geometry">
+         <rect>
+          <x>10</x>
+          <y>30</y>
+          <width>821</width>
+          <height>211</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QTableWidget {
+    background-color: #10131A;
+    alternate-background-color: #151922;
+    color: #E5E7EB;
+    border: 1px solid #303644;
+    border-radius: 10px;
+    gridline-color: #252B36;
+    selection-background-color: #1F4F46;
+    selection-color: white;
+}
+
+QTableWidget::item {
+    padding: 7px;
+    border: none;
+}
+
+QTableWidget::item:selected {
+    background-color: #1F4F46;
+    color: white;
+}
+
+QTableCornerButton::section {
+    background-color: #202532;
+    border: none;
+    border-right: 1px solid #303644;
+    border-bottom: 1px solid #303644;
+}
+
+QHeaderView::section {
+    background-color: #202532;
+    color: #F3F4F6;
+    padding: 7px;
+    border: none;
+    border-right: 1px solid #303644;
+    border-bottom: 1px solid #303644;
+    font-weight: 700;
+}</string>
+        </property>
+        <column>
+         <property name="text">
+          <string>Typ</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>Tytuł</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>Autor/Studio</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>Ilość</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>Akcje</string>
+         </property>
+        </column>
+       </widget>
+      </widget>
+     </widget>
+    </widget>
+   </widget>
+   <widget class="QLineEdit" name="Wyszukiwarka">
+    <property name="geometry">
+     <rect>
+      <x>220</x>
+      <y>30</y>
+      <width>451</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLineEdit#Wyszukiwarka {
+    background-color: #171A21;
+    color: #F3F4F6;
+    border: 1px solid #2A2F3A;
+    border-radius: 10px;
+    padding: 6px 12px;
+    selection-background-color: #10A37F;
+    selection-color: white;
+}
+
+QLineEdit#Wyszukiwarka:hover {
+    background-color: #1B1F27;
+    border: 1px solid #3B4252;
+}
+
+QLineEdit#Wyszukiwarka:focus {
+    background-color: #1B1F27;
+    border: 1px solid #10A37F;
+}</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="placeholderText">
+     <string>Szukaj użytkownika lub tytułu...</string>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>950</width>
+     <height>25</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

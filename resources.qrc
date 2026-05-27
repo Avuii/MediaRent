@@ -1,0 +1,15 @@
+<RCC>
+    <qresource prefix="/icons">
+        <file alias="add.png">icons/plus-small_3917179.png</file>
+        <file alias="add-user.png">icons/user-add_3917698.png</file>
+        <file alias="cancel.png">icons/cross-small.png</file>
+        <file alias="delete.png">icons/trash_3917378.png</file>
+        <file alias="export.png">icons/file-export.png</file>
+        <file alias="extend.png">icons/time-add.png</file>
+        <file alias="refresh.png">icons/rotate-reverse.png</file>
+        <file alias="rent.png">icons/rent-signal_13794604.png</file>
+        <file alias="return.png">icons/rotate-reverse.png</file>
+        <file alias="save.png">icons/disk.png</file>
+        <file alias="search.png">icons/search_3917132.png</file>
+    </qresource>
+</RCC>
