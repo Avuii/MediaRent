@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/screenshots/overview.png" alt="MediaRent application overview" width="900" />
+  <img src="screenshots/overview.png" alt="MediaRent application overview" width="900" />
 </p>
 
 ---
@@ -70,15 +70,15 @@ The main focus was on CRUD operations, relational data handling, input validatio
 
 | Active Rentals | Management Panel |
 |---|---|
-| <img src="docs/screenshots/active-rentals.png" alt="Active rentals view" width="420" /> | <img src="docs/screenshots/management-panel.png" alt="Management panel" width="420" /> |
+| <img src="screenshots/active-rentals.png" alt="Active rentals view" width="420" /> | <img src="screenshots/management-panel.png" alt="Management panel" width="420" /> |
 
 | Adding Item | Editing User |
 |---|---|
-| <img src="docs/screenshots/add-item.png" alt="Adding new item" width="420" /> | <img src="docs/screenshots/edit-user.png" alt="Editing user data" width="420" /> |
+| <img src="screenshots/add-item.png" alt="Adding new item" width="420" /> | <img src="screenshots/edit-user.png" alt="Editing user data" width="420" /> |
 
 | Extending Rental | Search Filter |
 |---|---|
-| <img src="docs/screenshots/extend-rental.png" alt="Extending rental date" width="420" /> | <img src="docs/screenshots/search-filter.png" alt="Search filter" width="420" /> |
+| <img src="screenshots/extend-rental.png" alt="Extending rental date" width="420" /> | <img src="screenshots/search-filter.png" alt="Search filter" width="420" /> |
 
 ---
 
@@ -261,17 +261,15 @@ MediaRent/
 ├── icons/
 ├── database/
 │   └── schema.sql
-├── docs/
-│   └── screenshots/
-│       ├── overview.png
-│       ├── active-rentals.png
-│       ├── management-panel.png
-│       ├── add-item.png
-│       ├── edit-user.png
-│       ├── extend-rental.png
-│       └── search-filter.png
+├── screenshots/
+│   ├── overview.png
+│   ├── active-rentals.png
+│   ├── management-panel.png
+│   ├── add-item.png
+│   ├── edit-user.png
+│   ├── extend-rental.png
+│   └── search-filter.png
 ├── README.md
-
 └── .gitignore
 ```
 
